@@ -1,0 +1,34 @@
+Texture		TexIdle			Images/Character/Idle.png
+Texture 	TexRun			Images/Character/Run.png
+Texture		TexJump			Images/Character/Jump.png
+Texture		TexRune			Images/Decoration/Animated/Rune.png
+Texture		TexCoin			Images/Decoration/Animated/Coin.png
+Texture		TexBox1			Images/Decoration/Objects/Boxes/2.png
+Texture		TexChest		Images/Decoration/Animated/Chest.png
+Texture		TexBackground	Images/Decoration/Background/orig.png
+Texture		TexBush1		Images/Decoration/Objects/Bushes/5.png
+Texture		TexBush2		Images/Decoration/Objects/Bushes/8.png
+Texture		TexRidge		Images/Decoration/Objects/Ridges/6.png
+Texture		TexTree1		Images/Decoration/Objects/Willows/2.png
+Texture		TexTree2		Images/Decoration/Objects/Trees/3.png
+Texture		TexFlag			Images/Decoration/Animated/Flag.png
+Texture		TexTileset1		Images/Decoration/Tiles/Tile1.png
+Texture		TexTileset2		Images/Decoration/Tiles/Tile2.png
+Texture		TexBullet		Images/Bullet/10.png
+Animation	Idle		TexIdle		6	12		
+Animation	Run		    TexRun		8	8
+Animation 	Jump		TexJump		12	3
+Animation	Rune		TexRune		4	10
+Animation 	Coin		TexCoin		4	10
+Animation	Box1		TexBox1		1	0
+Animation	Chest		TexChest	4	10
+Animation	Background	TexBackground	1	0
+Animation	Bush1		TexBush1	1	0
+Animation	Bush2		TexBush2	1	0
+Animation	Ridge		TexRidge	1	0
+Animation	Tree1		TexTree1	1	0
+Animation	Tree2		TexTree2	1	0
+Animation	Flag		TexFlag		1	0
+Animation	TileSet1	TexTileset1	1	0
+Animation	TileSet2	TexTileset2	1	0
+Animation	Bullet		TexBullet	1   0
